@@ -277,11 +277,25 @@ nav a:hover {
   height: 100%;
 }
 
+.archive-image {
+  margin: 1.5rem 0;
+}
+
+.archive-image .video-container {
+  position: static;
+  width: 100%;
+  height: auto;
+  padding-bottom: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
 .archive-image .video-container img {
   display: block;
   width: 100%;
   max-width: 100%;
-  height: auto;
+  height: auto; /* Em vez de 100%, evita distorção/colapso no mobile */
   object-fit: cover;
 }
 
